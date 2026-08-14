@@ -1,0 +1,4 @@
+.app-header {
+  height: 90px;
+  background: linear-gradient(135deg, #dc3545 0%, #dc3545 35%, #0d6efd 35%, #0d6efd 100%);
+}

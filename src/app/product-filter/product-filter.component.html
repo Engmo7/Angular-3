@@ -1,0 +1,6 @@
+<ul class="list-group">
+  <li class="list-group-item d-flex justify-content-between" *ngFor="let product of filteredProducts">
+    <span>{{ product.name }}</span>
+    <span class="badge bg-primary rounded-pill">{{ product.price }} EGP</span>
+  </li>
+</ul>
